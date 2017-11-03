@@ -9,3 +9,5 @@
 4. User can <U>share file</U> in storage(Only with group or public) or <U>just save file</U> in storage privately
 
 5. User can search file by searching name.
+
+6. User can upgrade storage by sharing file.
