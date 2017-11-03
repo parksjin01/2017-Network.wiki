@@ -1,6 +1,6 @@
 # Project _**Gaft-Cloud**_.
 #### Under development
-Progress: ![](http://progressed.io/bar/5)
+Progress: ![](http://progressed.io/bar/20)
 ---
 
 ## Purpose
