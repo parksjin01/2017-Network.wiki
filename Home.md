@@ -1,7 +1,15 @@
 # Project _**Gaft-Cloud**_.
 #### Under development
-Progress: ![](http://progressed.io/bar/45)
+Progress: ![](http://progressed.io/bar/70)
 ---
+
+## Description
+>Two famous cloud storage service in Korea is `google drive` and `naver cloud`  
+>We can easily upload file and searching/sharing file with using `google drive`  
+>However group sharing is inconvenient because user should send URL of each file to other users  
+>We can easily upload file and file group sharing with using `naver cloud`  
+>However searching other user's file is impossible and only photo, video and audio could be shared by group sharing  
+>Our service could share file publicly like web hard service. Also group sharing is easy. You can share file with group with just make group and upload file.  
 
 ## Purpose
 ---
