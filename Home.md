@@ -27,6 +27,7 @@ Progress: ![](http://progressed.io/bar/70)
 ---
 >JSON-Simple-1.1.1  
 >mysql-connector-java-5.1.44
+>tika-app-1.16
 
 ## Timeline
 ---
