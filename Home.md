@@ -19,7 +19,7 @@ Progress: ![](http://progressed.io/bar/70)
 
 ## Needed technology
 ---
->Java GUI programming  
+>JavaFX GUI programming  
 >Java socket programming  
 >MySQL
 
